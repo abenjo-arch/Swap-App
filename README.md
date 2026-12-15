@@ -9,7 +9,7 @@ Swap is a habit-change web app for college students. Blockers try to stop a bad 
 <!-- Add screenshots to a screenshots/ folder with these names and they'll show up here -->
 | Onboarding | Today's swap | Daily check-in |
 |---|---|---|
-| ![Onboarding](screenshots/onboarding.png) | ![Today's swap](screenshots/today.png) | ![Check-in](screenshots/checkin.png) |
+| ![Onboarding](onboarding.png) | ![Today's swap](today.png) | ![Check-in](checkin.png) |
 
 ---
 
