@@ -1,0 +1,12 @@
+# Your users' private data. Never upload this to GitHub.
+data/
+__pycache__/
+.DS_Store
+
+# Private notes with raw interview answers
+PROJECT_PLAN.md
+
+# Local tool folders and raw media
+.claude/
+.agents/
+Swap App Media/
